@@ -1,0 +1,16 @@
+/dist/
+/tools/run-*/
+*.exe
+*.pdb
+*.zip
+*.log
+*.user
+*.suo
+.vs/
+obj/
+bin/
+mock-*/
+*.sqlite*
+.env*
+Thumbs.db
+Desktop.ini
